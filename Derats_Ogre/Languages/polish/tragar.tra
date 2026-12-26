@@ -1,0 +1,102 @@
+@1 = ~Nie biæ! Tragar dobry!~
+@11 = ~Doprawdy? A niby dlaczego mia³bym ciê oszczêdziæ, ohydny ogrze?~ ~Doprawdy? A niby dlaczego mia³abym ciê oszczêdziæ, ohydny ogrze?~
+@12 = ~Dobry ogr? No proszê, tego jeszcze nie widzia³em.~ ~Dobry ogr? No proszê, tego jeszcze nie widzia³am.~
+@13 = ~Co to ma byæ... NIEBIESKI ogr?~
+@2 = ~Tragar nie ogr. Tragar krasnolud. Tragar potrzebowaæ pomocy.~
+@21 = ~Twierdzisz, ¿e jesteœ krasnoludem? A nie wygl¹dasz. Co ci siê sta³o, Tragarze?~
+@22 = ~Krasnolud, jasne. Przestañ sobie ze mnie kpiæ, ogrze.~
+@23 = ~Potrzebujesz pomocy? Wracaj do swojego plemienia.~
+@24 = ~Nie mam czasu na ¿ale jakiegoœ œmierdz¹cego ogra. *odejdŸ*~
+@3 = ~Tragar nie k³amaæ. Tragar naprawdê krasnolud. Tragar wypiæ miksturê, staæ siê niebieski ogr... ale w œrodku Tragar dalej krasnolud.~
+@31 = ~Miksturê, powiadasz? Brzmi to, jakbyœ stroi³ sobie ze mnie ¿arty – i bardzo mi siê to nie podoba.~
+@32 = ~Wypi³eœ miksturê i zamieni³eœ siê w niebieskiego ogra?~
+@33 = ~Oczywiœcie. A ja jestem królem Cormyru.~ ~Oczywiœcie. A ja jestem królow¹ Cormyru.~
+@4 = ~Tak! Tragar wypiæ miksturê, Tragar staæ siê niebieski ogr. Tragar ju¿ nie krasnolud. Wy pomóc Tragar?~
+@41 = ~Rozumiem... dobrze. ChodŸ z nami, spróbujemy ci pomóc.~
+@42 = ~Nie wiem. Twoja historia jest dziwna. Mikstura, która zamienia w niebieskiego ogra? Pierwsze s³yszê.~
+@43 = ~Tragar naprawdê ma mnie za g³upca? Przekona siê, ¿e to b³¹d.~ ~Tragar naprawdê ma mnie za g³upi¹? Przekona siê, ¿e to b³¹d.~
+@5 = ~To prawda! Tragar wypiæ miksturê, staæ siê niebieski ogr. Mikstura od kupiec gnom!~
+@51 = ~Mikstura od gnomiego handlarza? Bior¹c pod uwagê ich sk³onnoœæ do dziwactw, wiele by to wyjaœnia³o. No dobrze. ChodŸ z nami, pomo¿emy ci.~
+@52 = ~Hm... nadal brzmi to podejrzanie. Poszukam tego gnomiego kupca, ale ty zostajesz tutaj. *odejdŸ*~
+@6 = ~Wy Ÿli. Tragar nie potrzebowaæ wy. Iœæ!~
+@61 = ~Jak sobie chcesz. ¯egnaj, ogrze. *odejdŸ*~
+@62 = ~Czekaj, ¿artowa³em. Co ci siê w³aœciwie sta³o?~ ~Czekaj, ¿artowa³am. Co ci siê w³aœciwie sta³o?~
+@63 = ~Nikt nie bêdzie mówi³ do mnie takim tonem – zw³aszcza ogr. Do broni!~
+@7 = ~Prawda! Wy Ÿli. Wy odejœæ. Tragar nie potrzebowaæ wy.~
+@71 = ~Masz racjê. ¯egnaj, ogrze.~
+@72 = ~Och, nie tak prêdko. Ogr spaceruj¹cy po mieœcie... stra¿ miejska zap³aci³aby niez³¹ sumkê za t¹ informacjê.~
+@8 = ~Wy chcieæ walka? Tragar dobry, nie chcieæ walka.~
+@81 = ~*Zaatakuj*.~
+@82 = ~*OdejdŸ*.~
+@9 = ~Dobrze. Jeœli wy chroniæ Tragar przed stra¿, Tragar iœæ.~
+@91 = ~Przed stra¿¹? Tego nie planowaliœmy. Nie chcemy mieæ przeciwko sobie ca³ego miasta. Zostañ tu, poszukamy tego kupca i wrócimy po ciebie.~
+@92 = ~Nie martw siê – dopóki bêdziesz z nami, zadbamy o to, by nikt ciê nie skrzywdzi³.~
+@10 = ~Kupiec gnom sprzedawaæ dobra mikstura si³a. Tragar kupiæ miksturê, wypiæ... Tragar staæ siê niebieski ogr.~
+@101 = ~To mikstura sprzedawana przez gnomiego handlarza ciê tak urz¹dzi³a? Có¿, znaj¹c gnomy, to by wiele t³umaczy³o. ChodŸ z nami – pomo¿emy ci.~
+@102 = ~Rozumiem. Powiedz nam, gdzie znajdziemy tego kupca. Pójdziemy z nim porozmawiaæ.~
+@201 = ~Dobrze. Kupiec byæ na targowisku. Tragar czekaæ tutaj.~
+@202 = ~Wy wróciæ. Czego chcieæ?~
+@2021 = ~Przemyœla³em sprawê i twoja historia mnie intryguje. Opowiedz mi wiêcej.~ ~Przemyœla³am sprawê i twoja historia mnie intryguje. Opowiedz mi wiêcej.~
+@2022 = ~Stwierdzi³em, ¿e g³owa ogra krêc¹cego siê po mieœcie mog³aby du¿o znaczyæ dla stra¿y.~ ~Stwierdzi³am, ¿e g³owa ogra krêc¹cego siê po mieœcie mog³aby du¿o znaczyæ dla stra¿y.~
+@203 = ~Tragar znaleŸæ dobra mikstura si³a. Tragar wypiæ. Tragar staæ siê niebieski ogr. Tragar ju¿ nie krasnolud.~
+@204 = ~Wy iœæ sobie. Tragar nie lubiæ wy.~
+@205 = ~Wy wróciæ. ZnaleŸæ coœ?~
+@2051 = ~Tak, Tragarze. Mamy miksturê, która powinna przywróciæ ci normaln¹ postaæ.~
+@2052 = ~Tak. Rozmawialiœmy z kupcem. Da³ nam listê sk³adników do uwarzenia mikstury, która ciê uleczy.~
+@2053 = ~Nie, jeszcze nie. Chcieliœmy tylko sprawdziæ, czy nadal tu jesteœ.~
+@206 = ~Tragar nie ruszaæ siê. Tragar czekaæ.~
+@207 = ~Dobrze. Tragar móc pomóc, jeœli wy chcieæ.~
+@2071 = ~Nie trzeba. Przyszliœmy tylko ciê poinformowaæ – zostañ tu, wrócimy po ciebie.~
+@2072 = ~W³aœnie po to przyszliœmy. ChodŸ z nami, Tragarze.~
+@2081 = ~Przed stra¿¹? Tego nie planowaliœmy. Nie chcemy mieæ przeciwko sobie ca³ego miasta. Zostañ tutaj, wrócimy póŸniej.~
+@30 = ~Dobrze. Tragar wypiæ to teraz.~
+@301 = ~Zadzia³a³o! Nie wiem, jak wam dziêkowaæ, przyjaciele. Ale... ojej! Nadal jestem niebieski!~
+@3011 = ~Œwietnie... trzeba bêdzie wróciæ do kupca.~
+@3012 = ~Lepiej, byœ sam z nim porozmawia³ – i tak by nam nie uwierzy³. Wed³ug niego ka¿dy klient to „wieczny maruda”.~
+@3013 = ~Có¿... bywa. Wygl¹da na to, ¿e musisz siê do tego przyzwyczaiæ.~
+@3014 = ~Zacz¹³eœ mówiæ normalnie?~
+@302 = ~No piêknie... ale czeka³em ju¿ wystarczaj¹co d³ugo. Przyjecha³em do miasta w sprawie zlecenia i mam nadziejê, ¿e nie jest jeszcze za póŸno, by je wykonaæ. Swoj¹ dawn¹ postaæ odzyska³em, a na kolor bêdê musia³ poczekaæ. Powrót do klanu bêdzie ciekawy, to pewne. Jeszcze raz dziêkujê, przyjaciele. Mo¿e kiedyœ znów siê spotkamy.~
+@303 = ~Hm... zaskakuje mnie, ¿e tak to odbieracie, skoro poœwiêciliœcie tyle czasu, by mi pomóc. Ale rozumiem. Mo¿e rzeczywiœcie trwa³o to zbyt d³ugo. W porz¹dku – dziêkujê wam za wszystko, a z tym ostatnim problemem poradzê sobie sam. Jeszcze raz dziêki, przyjaciele. ¯egnajcie.~
+@304 = ~Tak, zróbmy to – tym razem jednak nie pójdziecie tam sami. Jestem wprawdzie niebieski, ale znów jestem krasnoludem. Powinienem móc chodziæ po mieœcie bez wiêkszych problemów... poza dziwnymi spojrzeniami i kilkoma docinkami, rzecz jasna.~
+@3041 = ~Jeœli chcesz do nas do³¹czyæ, jesteœ mile widziany.~
+@3042 = ~W³aœciwie jest nas ju¿ zbyt wielu. Ustalmy raczej jakieœ miejsce, w którym bêdziesz na mnie czeka³.~
+@305 = ~Przyjaciele... nie zamierzam bezczynnie czekaæ. Przyjecha³em tu do pracy i zamierzam j¹ wykonaæ, jeœli jeszcze nie jest za póŸno. Dziêkujê wam za wszystko – reszt¹ zajmê siê sam. ¯egnajcie.~
+@306 = ~Panie, jak widaæ, nadal jestem niebieski, i to przez twoj¹ miksturê si³y. Liczy³bym wiêc na to, ¿e znajdziesz skuteczny sposób, by wreszcie przywróciæ mi normalny kolor.~
+@307 = ~Spokojnie. Muszê ruszaæ. Mam w mieœcie robotê do wykonania i ju¿ dawno powinienem siê za ni¹ zabraæ. Nie bêdê siedzia³ i czeka³ na kolejne katastrofalne rozwi¹zanie – za³atwiê swoje sprawy w tym stanie, a kolorem zajmê siê póŸniej, po powrocie do klanu. Na pewno powitaj¹ mnie z uœmiechem.~
+@308 = ~Hej, hej! Wszyscy powinni siê uspokoiæ. Nie mogê teraz lataæ po mieœcie szukaj¹c jakiegoœ arcymaga – mam zadanie do wykonania. Pójdê swoj¹ drog¹ i zrobiê, co mam zrobiæ. O resztê zatroszczê siê póŸniej, gdy wrócê do klanu. Na pewno powitaj¹ mnie z uœmiechem.~
+@309 = ~Hm... w³aœciwie mam w mieœcie robotê do wykonania, a po tak d³ugim czekaniu nie mam ju¿ czasu szukaæ jakiegoœ potê¿nego maga. Niewa¿ne – poradzê sobie. Zobaczê, co da siê zrobiæ, kiedy wrócê do klanu. Na pewno powitaj¹ mnie œmiechem, to pewne. Jeszcze raz dziêkujê. Powodzenia.~
+@3010 = ~A, rzeczywiœcie! Od razu lepiej. Uwiêziony w ciele ogra mia³em problem z formu³owaniem d³u¿szych zdañ. Musia³em wróciæ do podstaw, ¿eby w ogóle siê dogadaæ – i kiepsko to wychodzi³o. O, proszê: bla, bla – dzia³a. I dobrze. No to ruszajmy dalej.~
+@30101 = ~W porz¹dku. Wracamy do kupca.~
+@30103 = ~Œwietnie. Teraz mo¿emy ciê zostawiæ.~
+@40 = ~Spotkanie z niebieskim ogrem
+
+Na cmentarzu w Athkatli spotka³em ogra... w dodatku niebieskiego... ukrywaj¹cego siê przed mieszkañcami. Twierdzi, ¿e jest w rzeczywistoœci krasnoludem zmienionym przez jak¹œ miksturê. Postanowi³em pomóc mu odzyskaæ jego prawdziw¹ postaæ.~ ~Spotkanie z niebieskim ogrem
+
+Na cmentarzu w Athkatli spotka³am ogra... w dodatku niebieskiego... ukrywaj¹cego siê przed mieszkañcami. Twierdzi, ¿e jest w rzeczywistoœci krasnoludem zmienionym przez jak¹œ miksturê. Postanowi³am pomóc mu odzyskaæ jego prawdziw¹ postaæ.~
+@401 = ~Spotkanie z niebieskim ogrem
+
+Na cmentarzu w Athkatli spotka³em ogra... niebieskiego... który ukrywa³ siê przed ludŸmi. Twierdzi³, ¿e jest przemienionym krasnoludem, ale mu nie uwierzy³em.~ ~Spotkanie z niebieskim ogrem
+
+Na cmentarzu w Athkatli spotka³am ogra... niebieskiego... który ukrywa³ siê przed ludŸmi. Twierdzi³, ¿e jest przemienionym krasnoludem, ale mu nie uwierzy³am.~
+@402 = ~Spotkanie z niebieskim ogrem
+
+Na cmentarzu w Athkatli spotka³em ogra... niebieskiego... który ukrywa³ siê wœród grobów. Uwa¿a³ siê za przemienionego krasnoluda, lecz nie da³em temu wiary i zabi³em go.~ ~Spotkanie z niebieskim ogrem
+
+Na cmentarzu w Athkatli spotka³am ogra... niebieskiego... który ukrywa³ siê wœród grobów. Uwa¿a³ siê za przemienionego krasnoluda, lecz nie da³am temu wiary i zabi³am go.~
+@405 = ~Spotkanie z niebieskim ogrem
+
+Mikstura przywróci³a Tragarowi jego krasnoludzk¹ postaæ, choæ pozosta³ niebieski. Zaproponowa³em pomoc, lecz nie chcia³ z nami iœæ, a jako ¿e nie mog³em przyj¹æ go do dru¿yny – odszed³ w³asn¹ drog¹.~ ~Spotkanie z niebieskim ogrem
+
+Mikstura przywróci³a Tragarowi jego krasnoludzk¹ postaæ, choæ pozosta³ niebieski. Zaproponowa³am pomoc, lecz nie chcia³ z nami iœæ, a jako ¿e nie mog³am przyj¹æ przyj¹æ do dru¿yny – odszed³ w³asn¹ drog¹.~
+@406 = ~Spotkanie z niebieskim ogrem
+
+Mikstura przywróci³a Tragarowi jego krasnoludzk¹ formê, ale wci¹¿ pozosta³ niebieski. Musimy ponownie porozmawiaæ z Lumensem, by rozwi¹zaæ tê ostatni¹ niedogodnoœæ.~
+@407 = ~Spotkanie z niebieskim ogrem
+
+Mikstura przywróci³a Tragarowi krasnoludzk¹ postaæ, chocia¿ pozosta³ niebieski. Nie jest to ju¿ jednak nasza sprawa.~
+@408 = ~Spotkanie z niebieskim ogrem
+
+Rozmawialiœmy ponownie z Lumensem o stanie Tarngarna. Dyskusja zakoñczy³a siê bez rozwi¹zania – Tarngarn nie chcia³ wdawaæ siê w konflikt i unika³ przemocy.~
+@409 = ~Spotkanie z niebieskim ogrem
+
+Rozmawialiœmy z Lumensem o stanie Tarngarna, lecz rozmowa nie przynios³a rozwi¹zania. Tarngarn nie zamierza d³u¿ej czekaæ na spe³nienie kolejnych teoretycznych rozwi¹zañ.~

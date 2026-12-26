@@ -1,0 +1,79 @@
+@0 = ~The Ogre and the Gnome: A Story of Blue mod do BG II EE i EET~
+
+@1 = ~Tragar~
+
+@2 = ~Lumens~
+
+@3 = ~Receptura mikstury odwracaj¹cej przemianê w ogra (niebieskiego)~
+
+@4 = ~Receptura mikstury odwracaj¹cej przemianê w ogra (niebieskiego) :
+
+Aby sporz¹dziæ tê miksturê, która powinna przywróciæ niebieskiemu ogrowi jego „ró¿ow¹” krasnoludzk¹ postaæ, potrzebujê nastêpuj¹cych sk³adników:
+
+Dwa szczurze ogony
+(ma³e, w¹t³e stworzonko, które ma os³abiæ si³ê ogrzych w³osów u¿ytych w poprzedniej miksturze).
+
+Ró¿owy lotos
+(dla nadania ró¿owej barwy. Kwiat przewrotnoœci, zarezerwowany dla najró¿niejszych æpunów; przeciwieñstwo ukochanych przez cukierników borówek z poprzedniej mikstury).
+
+Królicza ³apka
+(bo odrobina szczêœcia zawsze jest przydatna, zw³aszcza gdy liczy siê na konkretny efekt).
+
+Ser
+(dla smaku – bo szczurze ogony i ró¿owy lotos... no có¿).
+
+Wodny opal
+(rozdrobniony klejnot wzbogacaj¹cy miksturê; najlepiej bladoró¿owy, aby z³agodziæ dzia³anie ró¿owego lotosu).
+
+Py³ wró¿ek
+(aby dzia³anie mikstury sta³o siê trwa³e).~
+
+@5 = ~Szczurzy ogon~
+
+@6 = ~To wszystko, co zosta³o z nieszczêsnego szczura, którego zabiliœcie.~
+
+@7 = ~Królicza ³apka~
+
+@8 = ~Ta ³apka zosta³a odciêta z cia³a królika, który mia³ pecha przeci¹æ wam drogê.~
+
+@9 = ~Ró¿owy lotos~
+
+@10 = ~Ta halucynogenna roœlina jest niezwykle ceniona przez wszelkiego rodzaju na³ogowców.~
+
+@11 = ~Py³ wró¿ek~
+
+@12 = ~Ta niewielka gliniana fiolka zawiera delikatny py³ wró¿ek. Cenny sk³adnik, którego mo¿na u¿yæ w wielu magicznych procesach.~
+
+@13 = ~Ser~
+
+@14 = ~Ten kawa³ek sera pachnie wybornie i wygl¹da bardzo smakowicie.~
+
+@15 = ~Kolekcja cudownoœci Lumensa~
+
+@16 = ~Tarngarn £amignat~
+
+@17 = ~Mikstura odprzemieniania niebieskiego ogra~
+
+@18 = ~Miksturê tê sporz¹dzi³ Lumens, ekscentryczny kupiec-gnom. Powinna umo¿liwiæ Tragarowi, krasnoludowi przemienionemu w niebieskiego ogra, odzyskanie w³aœciwej formy i naturalnego koloru. O ile oczywiœcie zadzia³a tak, jak powinna...~
+
+@19 = ~Siostra burzy~
+
+@20 = ~Piêkno tej misternie zdobionej broni podkreœlaj¹ drobne runy mocy wygrawerowane na jej powierzchni. Wykonanie jej wymaga³o ogromnego nak³adu pracy i kunsztu. Z run zdaje siê s¹czyæ delikatna b³êkitna poœwiata.
+
+PARAMETRY
+
+Zdolnoœci bojowe:
+– 5% szans przy ka¿dym trafieniu na wyzwolenie Wy³adowania ³añcuchowego, które zadaje 4k6 obra¿eñ (nie rozró¿nia celów – trafia sojuszników i wrogów),
+– 2% szans przy ka¿dym trafieniu, ¿e piorun uderzy przeciwnika za 4k6 pkt. obra¿eñ.
+
+Obra¿enia: 1k8 +1
+TraK0: +1
+Typ obra¿eñ: sieczne
+OpóŸnienie: 4
+Rodzaj bieg³oœci: topór
+Typ broni: 1-rêczna
+
+Wymagania:
+– Si³a: 10
+
+Waga: 4~
