@@ -47,7 +47,13 @@ LANGUAGE ~Schinese~	~schinese~
 	~Derats_Ogre/Languages/schinese/Magasin-sorts.tra~
 	~Derats_Ogre/Languages/schinese/Magasin-objets.tra~
 	~Derats_Ogre/Languages/schinese/Besace.tra~
-
+	
+LANGUAGE ~Polish (by my_summertime, SoM Membress, part of CoB Clan)~	~Polish~
+	~Derats_Ogre/Languages/Polish/Setup.tra~
+	~Derats_Ogre/Languages/Polish/Magasin-sorts.tra~
+	~Derats_Ogre/Languages/Polish/Magasin-objets.tra~
+	~Derats_Ogre/Languages/Polish/Besace.tra~
+	
 BEGIN @0
 
 COPY	~Derats_Ogre/Bams/Quete~				~override~

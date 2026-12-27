@@ -1,0 +1,247 @@
+@503 = ~Klatka z egzotycznym ptakiem~
+@504 = ~W tej klatce znajduje siê egzotyczny ptak, który wygl¹da tak, jakby bardzo przyda³oby siê mu nowe, lepsze miejsce do ¿ycia.~
+
+@505 = ~Klatka z wiewiórkami~
+@506 = ~W klatce gniot¹ siê dwie wiewiórki.~
+
+@508 = ~To chyba martwy kot. Jest nadzwyczaj dobrze zakonserwowany i wygl¹da tak, jakby spa³.~
+
+@5011 = ~Lichtarz~
+@5012 = ~Ten lichtarz s³u¿y³ nie raz i nie dwa. Jego zmatowia³a powierzchnia pe³na jest wgnieceñ i wyszczerbieñ.~
+
+@5013 = ~Martwa mucha~
+@5014 = ~Martwa mucha. Tak ma³a i wysuszona, ¿e a¿ dziw, i¿ uda³o ci siê wyci¹gn¹æ j¹ z torby, nie krusz¹c jej na py³.~
+
+@5015 = ~Figurka ropuchy~
+@5016 = ~Ta niewielka drewniana figurka przedstawia ropuchê. Choæ wyrzeŸbiono j¹ ca³kiem zrêcznie, jakoœæ wykonania jest niska, o czym œwiadczy ³uszcz¹ca siê farba na wszystkich ostrzejszych krawêdziach.~
+
+@5017 = ~Gnij¹ca miodowa skóra~
+@5018 = ~Kiedyœ by³ to kawa³ek bardzo cennej miodowej skóry. Taka skóra to naprawdê lekkie p³ótno, u¿ywane przez elfy jako ochrona przed deszczem i wilgoci¹. Chocia¿ ³atwo j¹ podrzeæ, elfy potrafi¹ z niej robiæ namioty.~
+
+@5019 = ~Podusia~
+@5020 = ~Podusia! To naprawdê przydatna rzecz na noce pod gwiazdami, jeœli tylko masz j¹ przy sobie.~
+
+@5021 = ~Tkanina z¿erana przez mole~
+@5022 = ~Kiedyœ by³ to wysokiej jakoœci szarawy materia³, ale teraz jest z¿erany przez mole. Dziêki jego wysokiej jakoœci elfy bez trudu go zaczarowuj¹ i robi¹ z niego swoje p³aszcze.~
+
+@5023 = ~Element zepsutego urz¹dzenia~
+@5024 = ~Jest to element jakiegoœ skomplikowanego urz¹dzenia.
+
+PARAMETRY:
+
+Waga: 25~
+
+@5025 = ~Nasiona~
+@5026 = ~Nasiona te pochodz¹ z kilku najrzadszych roœlin tropikalnych, które mog¹ wzrastaæ w bardzo niekorzystnych warunkach klimatycznych.
+
+PARAMETRY:
+
+Waga: 0~
+
+@5027 = ~Rybia tuszka~
+@5028 = ~Pstr¹g kostkog³owy. To rzadka ryba wystêpuj¹ca tylko w jeziorach Dziesiêciu Miast. Ich oœci u¿ywa siê do wyrobu cennej skrymszy.~
+
+@5031 = ~Zardzewia³y klucz~
+@5032 = ~To du¿y, ¿elazny klucz. Nadgryz³ go ju¿ z¹b czasu, a na jego powierzchni widaæ œlady rdzy. Co i gdzie otwiera, pozostaje tajemnic¹.~
+
+@5033 = ~Zniszczona zbroja~
+@5034 = ~Ta zbroja, niegdyœ drogocenna zdobycz, nie nadaje siê ju¿ nawet dla szkieletu. Zosta³a przebita w kilku miejscach i nadkruszona w innych. Niepodobna, aby ten, kto j¹ nosi³, prze¿y³ ciosy, które wyrz¹dzi³y takie obra¿enia.
+
+PARAMETRY:
+
+Waga: 15~
+
+@5035 = ~Kreda~
+@5036 = ~Jest to najzwyklejszy pod s³oñcem kawa³ek kredy.~
+
+@5037 = ~Dziwny przedmiot~
+@5038 = ~Wygl¹da na to, ¿e jest to rodzaj misy. Do jej brzegu przymocowano dziwne metalowe elementy przypominaj¹ce kranik oraz kilka dŸwigni. Choæ przedmiot sprawia wra¿enie wykonanego w najwy¿szej jakoœci, ktoœ wywierci³ w jego dnie dziurê, czyni¹c go ca³kowicie bezu¿ytecznym.~
+
+@5039 = ~Galion~
+@5040 = ~To galion niewielkiej ³odzi rybackiej, wyrzeŸbiony w kszta³t kobiety patrz¹cej przed siebie. Wygl¹da bardzo staro, a ostry, s³ony zapach Maer Dualdon wci¹¿ siê go trzyma. Na spodzie rzeŸby widnieje napis „Spojrzenie Veiry”.
+
+Waga: 5~
+
+@5041 = ~Szmaciana lalka Pani Bólu~
+@5042 = ~Czas nie obszed³ siê ³askawie z t¹ ma³¹ szmacian¹ laleczk¹; roz³azi siê w szwach i pruje. NajwyraŸniej w zamierzeniach mia³a to byæ replika Pani Bólu, ale oczy z guzików i miêkkoœæ pluszu nie wzbudzaj¹ w tobie zbyt wielkiego strachu.~
+
+@5043 = ~Pazur~
+@5044 = ~Jest to pazur jakiegoœ du¿ego ptaka. Najpewniej zosta³ wyrzucony po czyimœ posi³ku.~
+
+@5045 = ~Rolka papieru~
+@5046 = ~Ta rolka papieru jest zaskakuj¹co d³uga i bardzo starannie przyciêta. S¹dz¹c po liczbie zwiniêtych warstw, jej ca³kowita d³ugoœæ musi wynosiæ co najmniej trzy metry – trudno zgadn¹æ, jak uda³o siê j¹ przygotowaæ z tak¹ precyzj¹. Co wiêcej, podczas rozwijania mo¿na zauwa¿yæ drobne naciêcia wykonane prostopadle do jej d³ugoœci, w odstêpach oko³o dziesiêciu centymetrów, które znacz¹co u³atwiaj¹ odrywanie fragmentów. Ta niezwyk³a rolka by³aby idealna do robienia notatek, gdyby nie to, ¿e papier jest tak cienki, i¿ niemal nie da siê po nim pisaæ – o³ówek przebija go na wylot. Krótko mówi¹c: bezu¿yteczny bubel!~
+
+@5047 = ~Wiecznie mroŸny puchar~
+@5048 = ~Ten wielki cynowy kufel niezwyk³ej konstrukcji. Na jego powierzchni wyryto dziwne runy. Utrzymuje sw¹ zawartoœæ w lodowatej temperaturze, niezale¿nie od warunków zewnêtrznych.
+
+Waga: 2~
+
+@5049 = ~Ma³y stalowy widelec~
+@5050 = ~Z ca³¹ pewnoœci¹ ten widelec nie jest naj³adniejszym ze sztuæców. Stalowy uchwyt jest zarysowany i lekko wygiêty, a zêby pokryte s¹ brudem.~
+
+@5051 = ~Pluszowy miœ~
+@5052 = ~Ten pluszowy miœ nie pragnie niczego bardziej ni¿ zostaæ przytulonym i wtuliæ siê w twoje ramiona. Spe³nisz jego ¿yczenie?~
+
+@5053 = ~Ka³amarz~
+@5054 = ~Ten niewielki porcelanowy ka³amarz to wraz z gêsim piórem nieod³¹czne przybory wszelkiego autoramentu skrybów i mêdrców.~
+
+@5055 = ~Ruda ¿elaza~
+@5056 = ~Bry³a rudy ¿elaza.~
+
+@5057 = ~List mi³osny~
+@5058 = ~Jest to pe³en uczuæ, pikantny i doœæ obrazowy list mi³osny. Nie sprecyzowano, kto jest jego autorem i do kogo jest skierowany.~
+
+@5059 = ~Brudne szmaty~
+@5060 = ~Ta wilgotna kupa szmat wygl¹da na tak¹, któr¹ u¿ywano do wycierania krwi i innych, jeszcze mniej przyjemnych substancji.~
+
+@5061 = ~Pachn¹cy welon~
+@5062 = ~To piêkny karmazynowy welon. Materia³ z jakiego go wykonano jest tak lekki i zwiewny, ¿e wydaje siê byæ raczej kolorow¹ poœwiat¹ ni¿ farbowan¹ tkanin¹. Jednak jeszcze bardziej niezwyk³y jest jego zapach – to bez w¹tpienia jeden z najbardziej egzotycznych i pobudzaj¹cych aromatów, jakie mia³eœ przyjemnoœæ kiedykolwiek wdychaæ.~
+
+@5063 = ~Poobijany kufel~
+@5064 = ~Ten zniszczony kufel jest ca³y poobijany, a jego ucho wygl¹da jakby mia³o zaraz odpaœæ. S¹dz¹c po wielkoœci niektórych wgnieceñ, ktoœ u¿ywa³ go raczej do rozbijania komuœ czaszki ni¿ do picia.~
+
+@5065 = ~Lodowa ró¿a~
+@5066 = ~Jest to albo ró¿a przemieniona w lód, albo te¿ kawa³ek lodu, który zosta³ precyzyjnie wykuty w kszta³cie ró¿y. Ca³oœæ wykonana jest tak misternie, ¿e nie sposób powiedzieæ, czy to prawdziwy kwiat, czy te¿ jego wizerunek. Jeœli to rzeŸba, jej twórca musia³ byæ prawdziwym mistrzem.~
+
+@5071 = ~Skóra yeti~
+@5072 = ~Te grube skóry cenione s¹ przed wszystkim za ich trwa³oœæ i ciep³o. Mieszkañcy Dziesiêciu Miast p³ac¹ za nie niez³e pieni¹dze, gdy¿ niewielu z nich zdecydowa³oby siê polowaæ na yeti w ich krainie. Niektórzy barbarzyñcy poluj¹ na yeti, gdy¿ tego wymaga ich obrz¹dek stania siê mê¿czyzn¹.
+
+PARAMETRY:
+
+Waga: 2~
+
+@5082 = ~Fajka~
+
+@50971 = ~Skorupa ¿ukoro¿ca~
+@50972 = ~Jest to czêœæ skorupy martwego ¿ukoro¿ca. Ich naturalny cielesny pancerz znany jest z niebywa³ej wrêcz elastycznoœci.
+
+PARAMETRY:
+
+Waga: 42~
+
+@50973 = ~Skóra umbrowego kolosa~
+@50974 = ~Ta skóra umbrowego kolosa sk³ada siê z chitynowych p³ytek i ¿ylastej skóry o ciemnobr¹zowym odcieniu. Nawet zdjêta z cia³a umbrowego kolosa wygl¹da na gêst¹ i nieprzeniknion¹.
+
+PARAMETRY:
+
+Waga: 25~
+
+@50975 = ~Róg do picia~
+@50976 = ~Ten majestatyczny róg do picia jest oprawiony w misternie rzeŸbione z³oto i wysadzany niebieskobia³ymi kamieniami pó³szlachetnymi.~
+
+@50977 = ~Sztaba z³ota~
+@50978 = ~To sztaba z³ota. Wa¿y z tonê, ale jeœli jest warta swej wagi w z³ocie...
+
+Waga: 0~
+
+
+@501001 = ~Pude³ko magicznych cukierków~
+@501002 = ~To du¿e pude³ko starannie przyozdobiono biel¹ i czerwieni¹, widnieje  te¿ na nim z³oty napis: „Weso³ej Wielkanocy”. Nie masz najmniejszego pojêcia, czym jest owa „Wielkanoc” ani sk¹d mog³o pochodziæ to pude³ko. Wygl¹da jednak na to, ¿e zosta³o zaczarowane tak, aby zawartoœæ zachowa³a œwie¿oœæ.
+W œrodku znajduj¹ siê ró¿ne rodzaje cukierków, u³o¿one w równych rzêdach i na kilku warstwach, z których ka¿d¹ oddziela grubszy arkusz opisuj¹cy w³aœciwoœci danego smako³yku:
+
+Pob³ogos³awiony cukierek
+To kawa³ek wyœmienitej czekolady mlecznej o nadzieniu pob³ogos³awionym przez potê¿nego kap³ana czcz¹cego bezimienne dobro. Tego, kto skonsumuje tê czekoladkê, otoczy czar B³ogos³awieñstwa. (Zaklêcie B³ogos³awieñstwo na spo¿ywaj¹cego)
+
+Cukierek szczêœcia
+Ten kawa³ek czekolady w kszta³cie ksiê¿yca wype³nia smakowity krem z prawoœlazu. Ten, kto po³aszczy siê na te s³odkoœci, na pewien czas podniesie poziom swojego szczêœcia. (Zaklêcie Szczêœcie na spo¿ywaj¹cego)
+
+Oszroniony miêtowy cukierek
+Kto spo¿yje siê ten niewielki, okr¹g³y kawa³ek s³odkoœci, temu z ust bêdzie wion¹³ tak czysty i lodowato zimny zapach miêty, ¿e zaraz znacznie wzroœnie jego Charyzma. (Zaklêcie Przyjaciele na spo¿ywaj¹cego)
+
+Cukierek Mechanusa
+Ten kawa³ek twardego cukierka ma kszta³t ma³ej przek³adni, czy te¿ mo¿e raczej ko³a zêbatego. To rodzaj czekoladki z lekkim metalicznym posmakiem. Kiedy w³o¿yæ j¹ do ust, poczuje siê lekkie mrowienie ³adunków elektrycznych na jej powierzchni. Powiada siê, ¿e kto zje tê czekoladkê w sprzyjaj¹cych okolicznoœciach, ten wezwie albo te¿ œci¹gnie na siebie b³yskawicê. (Zaklêcie Wezwanie b³yskawic wokó³ spo¿ywaj¹cego)
+
+Œwiêty cukierek
+Ten kawa³ek s³odkiej, czarnej czekolady ma w œrodku nadzienie, nad którym odprawiali mod³y kap³ani Eoialnu z zakonu mêdrców pochodz¹cego z Pierwotnego Œwiata. Ten, kto zje magiczny cukierek, uchroni siê na pewien czas przed zakusami z³ych mocy. (Zaklêcie Ochrona przed z³em na spo¿ywaj¹cego)~
+
+@5010021 = ~Pob³ogos³awiony cukierek~
+@5010022 = ~To kawa³ek wyœmienitej czekolady mlecznej o nadzieniu pob³ogos³awionym przez potê¿nego kap³ana czcz¹cego bezimienne dobro. Tego, kto skonsumuje tê czekoladkê, otoczy czar B³ogos³awieñstwa. (Zaklêcie B³ogos³awieñstwo na spo¿ywaj¹cego)~
+
+@5010023 = ~Cukierek szczêœcia~
+@5010024 = ~Ten kawa³ek czekolady w kszta³cie ksiê¿yca wype³nia smakowity krem z prawoœlazu. Ten, kto po³aszczy siê na te s³odkoœci, na pewien czas podniesie poziom swojego szczêœcia. (Zaklêcie Szczêœcie na spo¿ywaj¹cego)~
+
+@5010025 = ~Oszroniony miêtowy cukierek~
+@5010026 = ~Kto spo¿yje siê ten niewielki, okr¹g³y kawa³ek s³odkoœci, temu z ust bêdzie wion¹³ tak czysty i lodowato zimny zapach miêty, ¿e zaraz znacznie wzroœnie jego Charyzma. (Zaklêcie Przyjaciele na spo¿ywaj¹cego)~
+
+@5010027 = ~Cukierek Mechanusa~
+@5010028 = ~Ten kawa³ek twardego cukierka ma kszta³t ma³ej przek³adni, czy te¿ mo¿e raczej ko³a zêbatego. To rodzaj czekoladki z lekkim metalicznym posmakiem. Kiedy w³o¿yæ j¹ do ust, poczuje siê lekkie mrowienie ³adunków elektrycznych na jej powierzchni. Powiada siê, ¿e kto zje tê czekoladkê w sprzyjaj¹cych okolicznoœciach, ten wezwie albo te¿ œci¹gnie na siebie b³yskawicê. (Zaklêcie Wezwanie b³yskawic wokó³ spo¿ywaj¹cego)~
+
+@5010029 = ~Œwiêty cukierek~
+@50100210 = ~Ten kawa³ek s³odkiej, czarnej czekolady ma w œrodku nadzienie, nad którym odprawiali mod³y kap³ani Eoialnu z zakonu mêdrców pochodz¹cego z Pierwotnego Œwiata. Ten, kto zje magiczny cukierek, uchroni siê na pewien czas przed zakusami z³ych mocy. (Zaklêcie Ochrona przed z³em na spo¿ywaj¹cego)~
+
+
+@501003 = ~Bierka: czarny skoczek~
+@501004 = ~Ta figurka szachowa to czarny skoczek, wykonany z hebanu. Jest to jedna z wielu zaginionych figurek pochodz¹cych z legendarnych zestawów szachowych Niri Aluda. Niri Alud by³ magiem z Tethyru, który uwielbia³ grê w szachy. Czêsto podró¿owa³ wraz z szachami. Pragn¹³ umiejêtnoœci b³yskawicznego przyzywania sprzymierzeñców bez zdradzania swych zamiarów. Z tego powodu stworzy³ szerok¹ gamê zestawów do gry w szachy w ró¿nych kolorach, które przywo³ywa³y sztuczne, podobne do golemów automaty do wspierania go w walkach. Prawie wszystkie zestawy do gry w szachy Niri Aluda zaginê³y, kiedy zosta³ zaatakowany przez jeŸdŸców pustyni w Calimshanie. JeŸdŸcy, nie wiedz¹cy nic na temat magii, nie zwrócili uwagi na ton¹ce w piasku pustyni szachy. Te zestawy, które zabrali, zosta³y wkrótce rozdzielone, a poszczególne figurki i pionki przeby³y setki mil, czy to jako towar handlowy, czy to ³up z³odziejski. Poszukiwacze skarbów wci¹¿ ich poszukuj¹.
+
+PARAMETRY:
+
+Specjalne:
+– Przyzywa Czarnego skoczka
+Przyzywa przypominaj¹cego wojownika sojusznika, który atakuje automatycznie najbli¿szego wroga. Przyzywaj¹cy nie ma nad Czarnym skoczkiem ¿adnej kontroli.
+Zasiêg: 6 metrów
+Czas dzia³ania: 200 sekund
+
+Waga: 1~
+
+@5010041 = ~Czarny skoczek~
+
+@501005 = ~Bierka: bia³y goniec~
+@501006 = ~Ta figura szachowa to bia³y goniec, wykonany ze steatytu. Jest to jedna z wielu zaginionych figurek pochodz¹cych z legendarnych zestawów szachowych Niri Aluda. Niri Alud by³ magiem z Tethyru, który uwielbia³ grê w szachy. Czêsto podró¿owa³ wraz z szachami. Pragn¹³ umiejêtnoœci b³yskawicznego przyzywania sprzymierzeñców bez zdradzania swych zamiarów. Z tego powodu stworzy³ szerok¹ gamê zestawów do gry w szachy w ró¿nych kolorach, które przywo³ywa³y sztuczne, podobne do golemów automaty do wspierania go w walkach. Prawie wszystkie zestawy do gry w szachy Niri Aluda zaginê³y, kiedy zosta³ zaatakowany przez jeŸdŸców pustyni w Calimshanie. JeŸdŸcy, nie wiedz¹cy nic na temat magii, nie zwrócili uwagi na ton¹ce w piasku pustyni szachy. Te zestawy, które zabrali, zosta³y wkrótce rozdzielone, a poszczególne figurki i pionki przeby³y setki mil, czy to jako towar handlowy, czy to ³up z³odziejski. Poszukiwacze skarbów wci¹¿ ich poszukuj¹.
+
+PARAMETRY:
+
+Specjalne:
+– Przyzywa Bia³ego goñca
+Przyzywa przypominaj¹cego kap³ana sojusznika, który bêdzie automatycznie uzdrawia³ rannych cz³onków dru¿yny, dopóki nie zostan¹ oni w pe³ni uleczeni lub dopóki nie zabraknie mu czarów do rzucania. Przyzywaj¹cy nie ma nad Bia³ym goñcem ¿adnej kontroli.
+Zasiêg: 6 metrów
+
+Waga: 1~
+
+@5010061 = ~Bia³y goniec~
+
+@501007 = ~Gwizdek ochronny~
+@501008 = ~Gwizdek ten, sporz¹dzony z ludzkiej koœci, jest obowi¹zkowym narzêdziem ka¿dego praktykuj¹cego nekromanty. Czarodziejskie formu³y, jakimi opatrzono ten przedmiot, pozwalaj¹ jego w³aœcicielowi na wywo³anie czaru, je¿eli tylko umiejêtnie zadmie w magiczny gwizdek.
+
+PARAMETRY:
+
+Raz dziennie chroni u¿ytkownika Kloszem niewra¿liwoœci.~
+
+@501009 = ~Zwierciad³o obrazów~
+@5010010 = ~To zwierciad³o powo³uje do ¿ycia fantomowe kopie ka¿dego, kto tylko zajrzy w czarodziejskie lustro. Ka¿dy obraz jest doskona³¹ kopi¹ u¿ytkownika i mo¿e zmyliæ przeciwników. Istnieje szansa, ¿e przeciwnik zaatakuje iluzjê zamiast w³aœciciela lustra, co daje 50% szansy unikniêcia ataku.
+Lustra tego mo¿na u¿yæ tylko raz, bo kiedy jego magia zostanie wyzwolona, jego moc ulatnia siê, a sam przedmiot obraca siê zaraz w proch.
+
+PARAMETRY:
+
+Tworzy iluzoryczn¹ kopiê ka¿dej istoty, która w nie spojrzy.~
+
+@5010011 = ~Fajka otch³ani~
+@5010012 = ~To ma³a, drewniana fajka, wystrugana na podobieñstwo g³owy demona. Je¿eli zapaliæ tê fajkê, zaraz buchnie wielkim k³êbowiskiem œmiercionoœnych oparów, rodem z Otch³ani.
+
+PARAMETRY:
+
+Raz dziennie mo¿e stworzyæ Zabójcz¹ chmurê wokó³ palacza.~
+
+@5010013 = ~Skoncentrowany nektar kamienny~
+@5010014 = ~Ta butelka zawiera skoncentrowan¹ esencjê kamienia, która po spryskaniu ni¹ celu twardnieje i dzia³a jak zaklêcie Kamienna skóra. W butelce znajduje siê iloœæ wystarczaj¹ca na piêæ u¿yæ.
+
+PARAMETRY:
+
+W³aœciwoœci ³adunków:
+– Dzia³a jak zaklêcie Kamienna skóra na spryskan¹ postaæ; zapewnia 1k4 +2 warstwy ochrony na 2 godziny.~
+
+@5010015 = ~Plugawy Grimuar Deprawacji Mensela~
+@5010016 = ~Mensel z Cormyru, dawniej lord Immersea, by³ rzadkim rodzajem szlachcica. By³ to cz³owiek ¿yczliwy, hojny i uczynny a¿ do przesady. Dlatego te¿ szanowany i kochany by³ zarówno przez rodzinê jak i s³u¿bê oraz tych, którzy dom swój mieli na jego ziemi. Jakiœ czas po œmierci lorda Mensela znaleziono pod jego gabinetem tajemny skarbiec. Spadkobiercy lorda znaleŸli tam niewielki skarb... oraz plugawy grimuar deprawacji.
+
+Wprawdzie powstanie grimuaru oraz to¿samoœæ osób z tym zwi¹zanych, za wyj¹tkiem lorda Mensela rzecz jasna, owiana jest nadal tajemnic¹, lecz wiele szkodliwych plotek powsta³o i mimo up³ywu czasu wci¹¿ pozostaj¹ one w pamiêci. Najgorsz¹ z tych historii opowiedzia³ jasnowidz z Arabel. By³ to niezwykle pobo¿ny m³ody cz³owiek, który zasmucony wyjaœni³, i¿ lord Mensel, p³ac¹c wysok¹ cenê, rozkaza³ wykonaæ dla siebie grimuar, a nastêpnie zabi³ wszystkich, którzy o tym wiedzieli. Oskar¿enie to okry³o hañb¹ nazwisko Mensel oraz ca³¹ rodzinê.
+
+Wrzucono wiêc tê niechcian¹ ksi¹¿kê do pieca w œwi¹tyni, lecz ku zdumieniu zebranych nie stanê³a w p³omieniach, lecz zmieni³a siê natychmiast w chmurê œmierdz¹cego dymu. Od tego czasu nieprzyzwoity grimuar pojawia³ siê w wielu miejscach, znajdowany zupe³nie przypadkiem i zawsze za lat kilka znika³ równie niespodziewanie.
+
+Ta gruba, czarna i oprawiona w skórê ksiêga wype³niona jest niezwykle precyzyjnie wykonanym drzeworytem, który przedstawia wiele scen brutalnych perwersji. Wystarczy bardzo pobie¿ne zapoznanie siê z t¹ przejmuj¹c¹ ksi¹¿k¹ aby stwierdziæ, ¿e wszystkie mo¿liwe tabu zosta³y w niej prze³amane. Jednak, dla tych, którzy chc¹ dok³adnie przestudiowaæ to niepokoj¹ce dzie³o, umieszczone w nim zosta³o pismo runiczne oraz wskazówki rytualne, które ukryte zosta³y wokó³ iluminacji otaczaj¹cej ka¿dy drzeworyt. Mog¹ oni wykorzystaæ moc Nieprzyzwoitego Grimuaru Mensela i wezwaæ wielobiesa, który bêdzie wiernie im s³u¿y³. Mo¿na to zrobiæ tylko jeden raz w ci¹gu dnia.
+
+PARAMETRY:
+
+Specjalne:
+– Skorzystanie z grimuaru rzuca zarówno zaklêcie Ochrona Przed Z³em, jak i Wielobies
+– Plugawy Grimuar Deprawacji Mensela znika przy próbie zniszczenia go.
+
+Waga: 1~

@@ -1,0 +1,274 @@
+@2011 = ~Kwiatowe podmuchy Garlidola~
+@2012 = ~Kwiatowe podmuchy Garlidola 
+(Powonienie)
+
+Poziom: 1
+Zasiêg: 0
+Czas dzia³ania: 1 runda/poziom
+Czas rzucania: 2
+Obszar dzia³ania: rzucaj¹cy czar
+Rzut obronny: brak
+
+To zaklêcie zmienia woñ b¹ków wydawanych przez maga w zachwycaj¹cy, kwiatowy aromat. Podczas rzucania mo¿na wybraæ rodzaj kwiatów, które maj¹ byæ imitowane przy ka¿dym „wydarzeniu”. Jeœli nic nie zostanie okreœlone, zapach bêdzie losowy – ale zawsze przyjemny.~
+
+@2013 = ~Œpiewne bekniêcia Garlidola~
+@2014 = ~Œpiewne bekniêcia Garlidola 
+(Trawienie)
+
+Poziom: 1
+Zasiêg: 0
+Czas dzia³ania: 1 runda/poziom
+Czas rzucania: 2
+Obszar dzia³ania: rzucaj¹cy czar
+Rzut obronny: brak
+
+Zaklêcie zmienia bekniêcia maga w melodyjne ptasie trele. Przy ka¿dym bekniêciu rozlega siê æwierkanie niczym poranna pieœñ ziêby. Udane wieczory gwarantowane!~
+
+@2015 = ~Niewidzialne runy~
+@2016 = ~Niewidzialne runy
+(Ostro¿noœæ)
+
+Poziom: 1
+Zasiêg: 0
+Czas dzia³ania: sta³y
+Czas rzucania: 5
+Obszar dzia³ania: 5 run na poziom
+Rzut obronny: brak
+
+Zaklêcie pozwala wyryæ runy ca³kowicie niedostrzegalne dla wszelkich metod wykrywania – zarówno magicznych, jak i niemagicznych (w tym stosowanych przez samego czarodzieja). Runy nie maj¹ ¿adnej dodatkowej mocy.~
+@20161 = ~Wyryj~
+
+@2017 = ~Prêdkie przypomnienie Bertele’a~
+@2018 = ~Prêdkie przypomnienie Bertele’a 
+(Powtórzenie)
+
+Poziom: 1
+Zasiêg: 0
+Czas dzia³ania: natychmiastowy
+Czas rzucania: 1
+Obszar dzia³ania: rzucaj¹cy czar
+Rzut obronny: brak
+
+Zaklêcie pozwala magowi odzyskaæ z pamiêci jeden czar pierwszego poziomu.~
+
+@2021 = ~Niewidzialnoœæ dla rzeczy martwych~
+@2022 = ~Niewidzialnoœæ dla rzeczy martwych
+(Maskowanie)
+
+Poziom: 2
+Zasiêg: 30 metrów
+Czas dzia³ania: 1 runda/poziom
+Czas rzucania: 2
+Obszar dzia³ania: 1 istota
+Rzut obronny: brak
+
+Zaklêcie czyni cel ca³kowicie niewidocznym dla wszystkich przedmiotów nieo¿ywionych. Podobnie jak przy Potê¿niejszej niewidzialnoœci, osoba objêta dzia³aniem czaru mo¿e wykonywaæ dowolne dzia³ania, w tym ofensywne, nie staj¹c siê widoczn¹. Przedmioty nieo¿ywione nie s¹ w stanie jej wykryæ w ¿aden sposób.~
+@20221 = ~Niewidoczny dla rzeczy martwych~
+
+@2023 = ~Odkurczakowanie~
+@2024 = ~Odkurczakowanie
+(Normalizacja)
+
+Poziom: 2
+Zasiêg: 0
+Czas dzia³ania: natychmiastowy
+Czas rzucania: 2
+Obszar dzia³ania: rzucaj¹cy czar
+Rzut obronny: brak
+
+Zaklêcie pozwala magowi, który zosta³ przypadkowo przemieniony w kurczaka, odzyskaæ swoj¹ prawdziw¹ postaæ. Stworzone przez niezbyt utalentowanego adepta imieniem Melicamp (przynajmniej wedle oficjalnej wersji), zaklêcie jest niedoskona³e i wymaga odrobiny szczêœcia, by zadzia³aæ.
+
+Po pierwsze: trzeba umieæ rzuciæ je bêd¹c kurczakiem.  
+Po drugie: musi siê powieœæ rzut obronny przeciwko przemianie, inaczej zaklêcie dos³ownie rozbryzguje maga.  
+St¹d nale¿y je stosowaæ ostro¿nie.
+
+Uwaga: nie wiadomo, co siê stanie, jeœli rzuci je ktoœ, kto NIE jest kurczakiem – Melicamp nie mia³ ochoty testowaæ tego w ludzkiej formie.~
+
+@2031 = ~Arbuzowe wspomaganie~
+@2032 = ~Arbuzowe wspomaganie
+(Transport)
+
+Poziom: 3
+Zasiêg: dotyk
+Czas dzia³ania: 8 godzin
+Czas rzucania: 3
+Obszar dzia³ania: 1 istota
+Rzut obronny: brak
+
+Zaklêcie pomaga osobie objêtej jego dzia³aniem nosiæ wiêcej arbuzów. Nie zmienia ich wagi ani rozmiaru – jedynie pozwala dŸwigaæ ich wiêksz¹ liczbê.  
+
+Liczba dodatkowych arbuzów zale¿y od klasy postaci:
+– barbarzyñca: +1k8
+– wojownik / paladyn / ³owca: +1k6
+– mnich / kap³an: +1k4 +1
+– bard / z³odziej: +1k4
+– mag / czarodziej: +1k2~
+
+@2033 = ~Aura przeciw talerzom~
+@2034 = ~Aura przeciw talerzom 
+(Ochrona)
+
+Poziom: 3
+Zasiêg: 0
+Czas dzia³ania: 2 rundy/poziom
+Czas rzucania: 3
+Obszar dzia³ania: 1 metr wokó³ czaruj¹cego
+Rzut obronny: brak
+
+Czarodziej otacza siê aur¹ chroni¹c¹ go przed talerzami rzucanymi w jego stronê. Ka¿dy talerz, który przekroczy metrowy obszar, natychmiast zamienia siê w s³odki naleœnik.
+
+Zaklêcie nie zatrzymuje naleœnika – ten nadal leci, choæ jego masa i aerodynamika ulegaj¹ zmianie.
+
+Dzia³a WY£¥CZNIE na naczynia: talerze dowolnej wielkoœci i wagi.  
+Nie dzia³a na kubki, dzbanki, garnki ani przedmioty u¿ywane w bójkach.~
+
+@2035 = ~Pilne przywo³anie kapci~
+@2036 = ~Pilne przywo³anie kapci
+(Komfort)
+
+Poziom: 3
+Zasiêg: specjalny
+Czas dzia³ania: natychmiastowy
+Czas rzucania: 3
+Obszar dzia³ania: rzucaj¹cy czar
+Rzut obronny: brak
+
+Zaklêcie sprawia, ¿e u stóp maga pojawiaj¹ siê jego ulubione kapcie – gdziekolwiek by by³y. Nawet jeœli zawieruszy³y siê pod ³ó¿kiem, w innym domu albo w sferze kieszeniowej.
+
+Kapcie pojawiaj¹ siê na stopach czaruj¹cego, zastêpuj¹ aktualne obuwie, a nastêpnie pozostaj¹ tam, dopóki mag ich nie zdejmie.~
+
+@20361 = ~Wiewiórcze kapcie~
+@20362 = ~To twoje kapcie. S¹ niezwykle wygodne.~
+
+@2041 = ~Kameleon~
+@2042 = ~Kameleon 
+(Koloracja)
+
+Poziom: 4
+Zasiêg: 0
+Czas dzia³ania: 1 runda/poziom
+Czas rzucania: 4
+Obszar dzia³ania: rzucaj¹cy czar
+Rzut obronny: brak
+
+Pod wp³ywem tego zaklêcia czaruj¹cy mo¿e dowolnie zmieniaæ kolor swojej skóry i w³osów. W czasie trwania efektu nie ma ¿adnych ograniczeñ co do liczby dokonanych zmian.~
+@20421 = ~Aby zmieniæ kolory, wejdŸ w informacje postaci, kliknij „dostosuj”, potem „kolor” i wybierz barwy wed³ug uznania. Mo¿esz to robiæ wielokrotnie, nawet po zakoñczeniu dzia³ania czaru.~
+
+@2051 = ~Upiorna œciana~
+@2052 = ~Fantasmagoryjna œciana 
+(Iluzja/Maskowanie)
+
+Poziom: 5
+Zasiêg: –
+Czas dzia³ania: specjalny
+Czas rzucania: 1 runda
+Obszar dzia³ania: specjalny
+Rzut obronny: brak
+
+Zaklêcie tworzy niewidzialn¹, niewykrywaln¹ i niematerialn¹ œcianê. Maksymalna powierzchnia to 25 metrów kwadratowych na poziom, maksymalna gruboœæ – 20 cm na poziom. Mag o potê¿nej wyobraŸni mo¿e stworzyæ nawet ca³e iluzoryczne zamczysko, z tajnymi przejœciami.~
+@20521 = ~Stwórz!~
+
+@2053 = ~Przemiana ska³y w kamieñ~
+@2054 = ~Przemiana ska³y w kamieñ
+(Przekszta³cenie)
+
+Poziom: 5
+Zasiêg: 30 metrów
+Czas dzia³ania: sta³y
+Czas rzucania: 6
+Obszar dzia³ania: 2 m3/poziom
+Rzut obronny: neguje
+
+Zaklêcie przemienia ska³ê w stanie naturalnym (nieobrobion¹) w zwyk³y, niemagiczny kamieñ. Wybrana ska³a ma prawo do rzutu obronnego, o ile jest w pe³ni nienaruszona – jeœli jednak jest pêkniêta lub w naturalny sposób uszkodzona, rzutu nie wykonuje.
+
+Jeœli rzut obronny siê nie powiedzie lub nie przys³uguje, ska³a zostaje nieodwracalnie przemieniona w kamieñ.~
+
+@2061 = ~Podró¿ w czasie~
+@2062 = ~Podró¿ w czasie
+(Odizolowanie)
+
+Poziom: 6
+Zasiêg: –
+Czas dzia³ania: natychmiastowy
+Czas rzucania: 1 godzina
+Obszar dzia³ania: rzucaj¹cy czar
+Rzut obronny: brak
+
+To zaklêcie pozwala na podró¿ w przysz³oœæ. Aby je rzuciæ, mag musi dysponowaæ laboratorium wyposa¿onym w zamykan¹ szafê. Na czas inkantacji (1 godzina) musi pozostaæ w jej wnêtrzu. Po wyjœciu z szafy zostaje przeniesiony w przysz³oœæ – mniej wiêcej o godzinê od momentu rozpoczêcia rzucania zaklêcia. Zaklêcie jest jednokierunkowe i nie pozwala na podró¿ w przesz³oœæ.~
+@20621 = ~Czar przerwany: Ojej, nie jestem w szafie mojego laboratorium.~
+
+@2063 = ~Osobista reinkarnacja~
+@2064 = ~Osobista reinkarnacja 
+(Wskrzeszenie)
+
+Poziom: 6
+Zasiêg: 0
+Czas dzia³ania: natychmiastowy
+Czas rzucania: 8
+Obszar dzia³ania: rzucaj¹cy czar
+Rzut obronny: brak
+
+Jesteœ martwy? ¯aden problem. Rzuæ ten czar, a zostaniesz wskrzeszony – z wszystkimi swoimi przedmiotami przy sobie, gotów wkrótce wznowiæ walkê, maj¹c zapamiêtane te same zaklêcia, które posiada³eœ w chwili œmierci. Ka¿de osobiste wskrzeszenie kosztuje 2 punkty ¿ycia, trwale utracone.
+
+Ten czar mo¿e dzia³aæ wy³¹cznie na osobê naprawdê martw¹, co wyklucza nieumar³ych. Nie mo¿e te¿ oddzia³ywaæ na maga, który przekroczy³ granicê naturalnego wieku i zmar³ ze staroœci.~
+@20641 = ~Masz pecha! Ten czar mia³ zostaæ rzucony przez martwego, aby przywróciæ go do ¿ycia. ¯ywy, który go rzuca, wywo³uje skutek odwrotny – có¿, ma to sens!~
+
+@2071 = ~Przyzwanie czyszcz¹cego szlamu~
+@2072 = ~Przyzwanie czyszcz¹cego szlamu 
+(Sprz¹tanie)
+
+Poziom: 7
+Zasiêg: pole widzenia
+Czas dzia³ania: 1 dzieñ/poziom
+Czas rzucania: 6
+Obszar dzia³ania: specjalny
+Rzut obronny: brak
+
+Ten czar przywo³uje szlam czyszcz¹cy – amorficzne stworzenie, które oczyœci ka¿de zamkniête pomieszczenie z nagromadzonego brudu. Szlam jest ¿ar³oczny wzglêdem nieczystoœci: po³yka i rozpuszcza kurz, py³ i odpadki. Nie walczy, a jeœli musi, po prostu zaczyna rzucaæ w napastników bakteriobójczym myd³em, aby ich umyæ, jeœli s¹ brudni.
+
+Czar mo¿e byæ rzucony wy³¹cznie w pomieszczeniach; szlam czyszcz¹cy nie znosi œwiat³a dziennego i topnieje w 1k4 rund, jeœli zostanie wystawiony na jego dzia³anie (mo¿e jednak przemieszczaæ siê przy oknie, o ile siê przy nim nie zatrzyma).
+
+Uwaga: kr¹¿¹ niepewne pog³oski, ¿e pewien ma³y szlam czyszcz¹cy ca³kowicie oczyœci³ wielk¹ bibliotekê Kalieshiry, pozostawiaj¹c pust¹, sterylnie czyst¹ wie¿ê.~
+
+@20111 = ~Superbohaterstwo~
+@20112 = ~Superbohaterstwo 
+(Ewolucja)
+
+Poziom: 11
+Zasiêg: 0
+Czas trwania: sta³y
+Czas rzucania: 5 rund
+Obszar dzia³ania: rzucaj¹cy czar
+Rzut obronny: brak
+
+Po rzuceniu tego czaru mag zyskuje wreszcie moc superprzyœpieszenia. Si³a zaklêcia zapewnia wyj¹tkowe tempo, wiêksze ni¿ prêdkoœæ œwiat³a. Mag obdarzony t¹ moc¹ staje siê istot¹, której nie zdo³a dogoniæ nawet bóstwo; nie jest ju¿ igraszk¹ losu. Jest ponad to.~
+@201121 = ~Magia zadzia³a³a: od teraz jesteœ istot¹ ¿yj¹c¹ w permanentnym przyspieszeniu. Sekunda dla ciebie to tysi¹c lat dla reszty wszechœwiata. Wszystko wydaje siê nieruchome i bezbarwne, bo poruszasz siê szybciej ni¿ fotony.~
+
+@20113 = ~Superteleportacja~
+@20114 = ~Superteleportacja
+(Transpozycja)
+
+Poziom: 11
+Zasiêg: –
+Czas trwania: sta³y
+Czas rzucania: 5 rund
+Obszar dzia³ania: nieskoñczony
+Rzut obronny: brak
+
+Aby rzuciæ ten czar, mag musi znajdowaæ siê w obrêbie wszechœwiata. Jeœli go tam nie ma, nie mo¿e go rzuciæ.
+
+Jeœli wszechœwiat znajduje siê w zasiêgu, mag rzucaj¹cy zaklêcie, wraz ze swoj¹ odzie¿¹, ekwipunkiem, osobami stoj¹cymi obok i gruntem pod stopami, zostaje natychmiast teleportowany tysi¹c lat œwietlnych w lewo – czyli wraz z nim przenosi siê ca³e otoczenie (planeta, uk³ad s³oneczny, galaktyk, multiwersum). Poniewa¿ WSZYSTKO przemieszcza siê jednoczeœnie, nieœwiadomy obserwator móg³by pomyœleæ, ¿e nic siê nie sta³o. Dlatego czar mo¿e byæ zarówno spektakularny, jak i kompletnie niezauwa¿alny, choæ anga¿uje si³y kosmiczne.~
+
+@20115 = ~Zmiana wymiaru~
+@20116 = ~Zmiana wymiaru 
+(Konwersja)
+
+Poziom: 11
+Zasiêg: 0
+Czas trwania: sta³y
+Czas rzucania: 5 rund
+Obszar dzia³ania: rzucaj¹cy czar
+Rzut obronny: brak
+
+Czar zmienia wymiar istnienia maga. To coœ wiêcej ni¿ zmiana sfery – zmienia siê sama struktura wszechœwiata, przez któr¹ podró¿uje czaruj¹cy. Przechodzi z wymiaru 2D do 3D. To fundamentalna transformacja, daj¹ca nowy sposób postrzegania œwiata i niemal ca³kowit¹ zmianê znanych regu³. Od tej pory mag mo¿e staæ wy³¹cznie wyprostowany.~
+@201161 = ~Mo¿esz teraz wyjœæ z BG II i odtworzyæ swoj¹ postaæ w Neverwinter Nights 1 lub 2, aby doœwiadczyæ œwiata 3D i zasad D&D 3.5.~
